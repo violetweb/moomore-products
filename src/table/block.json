@@ -1,0 +1,29 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "moomore/table",
+	"title": "Product Table",
+   	"category": "moo-products-category",	
+	"description": "Product Table",    
+    "usesContext": ["postId", "postType"],			
+	"supports": {
+		"html": true
+	},
+	"editorScript": "file:./index.js",	
+    "attributes": {		
+		"headingColor": {
+			"type": "string"			
+		},
+		"headingTextColor": {
+			"type": "string"
+		},
+		"alignment": {
+			"type": "string"
+		}
+	},
+	"example": {
+		"attributes": {			
+			"product_blurb": "https://www.placeholder.it"
+		}
+	}
+	
+}

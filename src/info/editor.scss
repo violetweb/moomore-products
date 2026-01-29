@@ -1,0 +1,79 @@
+.editor-styles-wrapper .editor-editor-canvas__post-title-wrapper > :where(:not(.alignleft):not(.alignright):not(.alignfull)) {
+	max-width:100%!important;
+}
+.editor-styles-wrapper .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){
+  max-width:1920px!important;
+}
+body {
+  line-height: 1.6;  
+  font-size: 1rem;
+  font-family: var(--font-family-base);
+  font-weight:400;
+}
+#product-info h2 {
+  font-size:1rem;
+  line-height:1;
+}
+#product-info .h1 {
+  font-size: 1.125rem;
+  line-height: 1.2;
+ 
+  font-family: "DM Sans", Sans-serif;  
+  margin-bottom: 35px;  
+  font-weight:700;
+}
+#product-info h1.title {
+  font-family: "DM Sans";
+  color:#111111;
+ line-height: 1.2;
+ 
+  font-family: "DM Sans", Sans-serif;  
+  margin-bottom: 35px;  
+  font-weight:700;
+}
+#product-info .feature-title {
+  font-family:"DM Sans";
+  color: #111111;
+  
+}
+#product-info .sub-title,
+{
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+#product-info .fadeInUp {
+  -webkit-animation-name: fadeInUp;
+  animation-name: fadeInUp;
+}
+#product-info .single-product-info-left p {
+  font-size: 18px;
+  line-height: 1.5;
+  font-weight: 400;
+  margin-bottom: 35px;
+}
+#product-info .single-product .btn {
+  font-size: 14px;
+  padding: 9px 20px;
+  margin-bottom: 10px;
+}
+#product-info .single-product-info-left {
+  padding:0 40px;
+}
+#product-info .single-product-media img {
+  width:100%;
+  height: auto;
+  object-fit:cover;
+}
+
+.choose-bg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 45%;
+  height: 100%;
+  background: #edf8ff;
+  z-index: -1;
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "moomore/reveal",
+  "version": "0.1.0",
+  "title": "Slide Reveal",
+  "description": "",
+  "category": "moomore-custom-category",
+  "textdomain": "moomore-domain",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "example": {
+    "attributes": {
+      "authorName": "Hero Reveal",
+      "authorURL": "https://moomore.ca"
+    }
+  },
+  "keywords": [
+    "moomore"
+  ]
+}

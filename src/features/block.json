@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "moomore/features",
+	"title": "Product Features List",
+	"ancestor": [ "moomore/info" ],
+	"description": "Holds the repeating features",
+    "usesContext": ["postId", "postType"],	
+	"supports": {
+		"html": true
+	},
+	"editorScript": "file:./index.js",		
+    "attributes": {
+		"rows": {
+			"type": "number"
+		},
+		"product_feature_title": {
+			"type": "string"
+		},
+		"featureList": {
+			"type": "array"
+		}
+	},
+	"providesContext": {        
+		"moomore/repeater": "rows",
+		"postId": "postId",
+		"postType": "postType",
+		"featureList": "featureList"
+   }
+	
+}

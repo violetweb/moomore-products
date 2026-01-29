@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "moomore/products",
+  "version": "0.1.0",
+  "title": "Products",
+  "category": "moo-products-category",
+  "textdomain": "products-plugin",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./index.css",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "example": {
+    "attributes": {
+      "authorName": "Product Blocks",
+      "authorURL": "https://moomore.ca",
+      "textColor": "#bb0000"
+    }
+  },
+  "keywords": [
+    "moomore"
+  ]
+}

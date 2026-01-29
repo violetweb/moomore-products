@@ -1,0 +1,26 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "moomore/video",
+  "version": "0.1.0",
+  "title": "Product Cover Video",
+  "description": "Video Background Full Width",
+  "category": "moo-products-category",
+  "textdomain": "products-plugin",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "render": "file:./render.php",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "example": {
+    "attributes": {
+      "authorName": "Products Blocks",
+      "authorURL": "https://moomore.ca"
+    }
+  },
+  "keywords": [
+    "moomore"
+  ]
+}

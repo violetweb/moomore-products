@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "moomore/repeatertwo",
+  "title": "Spec Repeater",
+  "description": "This block will repeat.",
+  "usesContext": [
+    "moomore/specrows",
+    "postId",
+    "postType",
+    "specList"
+  ]
+}

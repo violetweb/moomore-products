@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "moomore/repeater",
+  "title": "Feature Repeater",
+  "description": "This block will repeat.",
+  "usesContext": [
+    "moomore/rows",
+    "postId",
+    "postType",
+    "featureList"
+  ]
+}

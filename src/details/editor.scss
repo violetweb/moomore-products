@@ -1,0 +1,32 @@
+.two-columns {
+    display:flex;
+}
+
+.two-columns > div:first-child {
+    width:40%;
+    padding:1rem;
+}
+.two-columns > div {
+	width:60%;
+	padding:1rem;
+}
+
+
+#details ul.tags {
+	list-style-type: none;	
+	padding-left:0;
+	
+	margin:0 0 5px 0;
+}
+#details ul.tags li {
+	text-transform:uppercase;
+	color:#333;
+	font-weight:bold;
+	font-size:0.85em;
+	background-color:#efefef;
+	display:inline-block;
+	padding:10px;
+	display:inline-block;
+	margin-right:5px;
+
+}

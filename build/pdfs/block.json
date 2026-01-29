@@ -1,0 +1,31 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "moomore/pdfs",
+  "title": "Product PDFs",
+  "category": "moo-products-category",
+  "description": "PDF Library",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "supports": {
+    "html": true
+  },
+  "editorScript": "file:./index.js",
+  "attributes": {
+    "media_id": {
+      "type": "string"
+    },
+    "media_url": {
+      "type": "string"
+    },
+    "media_name": {
+      "type": "string"
+    }
+  },
+  "example": {
+    "attributes": {
+      "pdf": "https://www.placeholder.it"
+    }
+  }
+}

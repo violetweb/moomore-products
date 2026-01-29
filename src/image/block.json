@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "moomore/image",
+	"title": "Product Image",
+    "category": "moo-products-category",
+	"description": "Select a Product Image.",    
+    "usesContext": ["postId", "postType"],			
+	"supports": {
+		"html": true
+	},
+	"editorScript": "file:./index.js",	
+    "attributes": {
+		"product_image": {
+			"type": "string"
+			
+		}
+	},
+	"example": {
+		"attributes": {			
+			"product_image": "https://www.placeholder.it"
+		}
+	}
+	
+}

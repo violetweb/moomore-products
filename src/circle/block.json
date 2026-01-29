@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "moomore/circle",
+	"title": "Products Circle",
+    "category": "moo-products-category",
+	"description": "add in your main description",    
+    "usesContext": ["postId", "postType"],			
+	"supports": {
+		"html": true
+	},
+	"editorScript": "file:./index.js",	
+    "attributes": {
+		"product_circle": {
+			"type": "array"
+			
+		}
+	},
+	"example": {
+		"attributes": {			
+			"blurb": "https://www.placeholder.it"
+		}
+	}
+	
+}

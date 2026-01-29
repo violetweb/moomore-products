@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "moomore/details",
+  "title": "Basic Details",
+  "category": "moomore-custom-category",
+  "description": "Provide title, basic content.",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "supports": {
+    "html": true
+  },
+  "editorScript": "file:./index.js",
+  "attributes": {
+    "logo": {
+      "type": "string"
+    }
+  },
+  "example": {
+    "attributes": {
+      "logo": "https://www.placeholder.it"
+    }
+  }
+}

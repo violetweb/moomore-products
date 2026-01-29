@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"name": "moomore/specifications",
+	"title": "Product Specifications",
+	"category": "moo-products-category",
+	"ancestor": [ "moomore/info" ],
+	"description": "Holds the repeating features",
+    "usesContext": ["postId", "postType"],	
+	"supports": {
+		"html": true
+	},
+	"editorScript": "file:./index.js",		
+    "attributes": {
+		"rows": {
+			"type": "number"
+		},
+		"product_spec_title": {
+			"type": "string"
+		},
+		"specList": {
+			"type": "array"
+		}
+	},
+	"providesContext": {        
+		"moomore/repeatertwo": "specrows",
+		"postId": "postId",
+		"postType": "postType",
+		"specList": "specList"
+   }
+	
+}

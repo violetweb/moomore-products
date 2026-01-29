@@ -1,0 +1,2 @@
+#spec-list{background-color:#dbe3ea;padding:50px}li{align-items:center;display:flex;font-size:1.1rem;font-weight:500;padding-bottom:20px}button{background:var(--wp-components-color-accent-darker-10,var(--wp-admin-theme-color-darker-10,#2145e6));border:none;color:var(--wp-components-color-accent-inverted,#fff);display:inline-block;padding:5px}button:hover{background-color:#286090;border-color:#204d74;color:#fff}
+li.feature-repeater div{display:inline-block;margin-left:20px}li.feature-repeater button{display:inline-block}

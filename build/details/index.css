@@ -1,0 +1,1 @@
+.two-columns{display:flex}.two-columns>div:first-child{padding:1rem;width:40%}.two-columns>div{padding:1rem;width:60%}#details ul.tags{list-style-type:none;margin:0 0 5px;padding-left:0}#details ul.tags li{background-color:#efefef;color:#333;display:inline-block;font-size:.85em;font-weight:700;margin-right:5px;padding:10px;text-transform:uppercase}

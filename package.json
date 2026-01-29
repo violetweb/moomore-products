@@ -1,0 +1,28 @@
+{
+	"name": "moomore-products",
+	"version": "0.1.0",
+	"description": "Product Blocks",
+	"author": "Valerie Trotter (moomore.ca)",
+	"license": "GPL-2.0-or-later",
+	"main": "build/index.js",
+	"scripts": {
+		"build": "wp-scripts build --webpack-copy-php",
+		"format": "wp-scripts format",
+		"lint:css": "wp-scripts lint-style",
+		"lint:js": "wp-scripts lint-js",
+		"packages-update": "wp-scripts packages-update",
+		"plugin-zip": "wp-scripts plugin-zip",
+		"start": "wp-scripts start --webpack-copy-php",
+		"css-compile": "node-sass --include-path node_modules --output-style compressed --source-map true --source-map-contents true --precision 6 scss -o assets/css/"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^27.9.0",
+		"bootstrap": "^5.3.3",
+		"sass": "^1.77.8",
+		"sass-loader": "^16.0.0",
+		"style-loader": "^4.0.0"
+	},
+	"dependencies": {
+		"save-dev": "^0.0.1-security"
+	}
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "moomore/brand",
+  "version": "0.1.0",
+  "title": "Product Brand",
+  "description": "Select product brand",
+  "category": "moo-product-category",
+  "textdomain": "moomore-domain",
+  "editorScript": "file:./index.js",
+  "style": "file:./style.css",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "keywords": [
+    "moomore"
+  ]
+}

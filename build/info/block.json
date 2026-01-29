@@ -1,0 +1,37 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "name": "moomore/info",
+  "title": "Product Info",
+  "category": "moo-products-category",
+  "description": "Product General Information",
+  "usesContext": [
+    "postId",
+    "postType"
+  ],
+  "supports": {
+    "html": true
+  },
+  "editorScript": "file:./index.js",
+  "attributes": {
+    "product_title": {
+      "type": "string"
+    },
+    "product_description": {
+      "type": "string"
+    },
+    "product_short_description": {
+      "type": "string"
+    },
+    "product_tagline": {
+      "type": "string"
+    },
+    "product_image": {
+      "type": "string"
+    }
+  },
+  "example": {
+    "attributes": {
+      "product_image": "https://www.placeholder.it"
+    }
+  }
+}
